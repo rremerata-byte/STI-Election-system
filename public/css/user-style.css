@@ -1,0 +1,220 @@
+:root {
+    --sti-blue-dark: #003399;
+    --sti-yellow-lime: #DFFF00;
+    --dashboard-bg: #f3ff00;
+    --sidebar-bg: #e6e6e6;
+    --success-color: #34D399;
+    
+    /* Election Card Colors */
+    --sti-red: #8B0000;
+    --sti-purple: #9932CC;
+    --sti-green: #38761D;
+    --sti-orange: #FF6700;
+    --sti-teal: #008080;
+    --sti-cyan: #00CED1;
+    --sti-Black: #0c0c0c;
+    --sti-lime: #A2D100;
+    --table-header-bg: #EAEAEA;
+
+    /* Result specific colors */
+    --results-bg: #F0F0F0;
+    --winner-bar-color: #34D399;
+    --loser-bar-color: #9CA3AF;
+}
+
+.font-inter {
+    font-family: 'Inter', sans-serif;
+}
+
+.sidebar-link {
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.sidebar-link.active {
+    background-color: #d1d1d1;
+    border-left: 5px solid var(--sti-blue-dark);
+    font-weight: bold;
+    color: var(--sti-blue-dark);
+    padding-left: 0.75rem !important;
+}
+
+.sidebar-link:hover {
+    background-color: #d9d9d9;
+}
+
+.chart-card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.election-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.election-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.vote-btn {
+    cursor: pointer;
+}
+
+.candidate-radio-label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    transition: background-color 0.2s;
+}
+
+.candidate-radio-label:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.candidate-radio {
+    appearance: none;
+    width: 30px;
+    height: 30px;
+    border: 4px solid white;
+    border-radius: 50%;
+    background-color: transparent;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.candidate-radio:checked {
+    background-color: white;
+}
+
+.checkmark-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: var(--success-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px rgba(52, 211, 153, 0.5);
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.schedule-table thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    letter-spacing: 0.05em;
+}
+
+.schedule-table tbody tr {
+    transition: background-color 0.15s;
+}
+
+.schedule-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.candidate-detail-container {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    overflow-y: auto;
+}
+
+.candidate-detail-card {
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+    background-color: #f9fafb;
+    border-radius: 10px;
+    border: 2px solid #e5e7eb;
+}
+
+.candidate-detail-card p {
+    margin: 8px 0;
+    color: #374151;
+}
+
+.vertical-divider {
+    width: 2px;
+    background-color: #d1d5db;
+    align-self: stretch;
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 10px;
+    background-color: #e5e7eb;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    transition: width 0.5s ease-in-out;
+}
+
+.candidate-result-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.candidate-initial-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    flex-shrink: 0;
+}
+
+.results-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.vote-table th,
+.vote-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.vote-table thead th {
+    background-color: var(--table-header-bg);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+}
+
+.vote-table tbody tr {
+    transition: background-color 0.15s;
+}
+
+.vote-table tbody tr:hover {
+    background-color: #f9fafb;
+}
